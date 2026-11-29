@@ -1,5 +1,19 @@
 [
   {
+    "id": "li-4054708883",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack Confirmé (H/F)",
+    "company": "Extia",
+    "location": "Paris",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-11-29",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-confirm%C3%A9-h-f-at-extia-4054708883",
+    "experience_detected": "unknown",
+    "first_seen": "2026-11-29T22:28:33.766811+00:00"
+  },
+  {
     "id": "ft-9315451",
     "source": "France Travail",
     "title": "Développeur web fullstack (H/F)",
@@ -1734,19 +1748,5 @@
     "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-senior-founding-engineer-h-f-at-leonar-4493594462",
     "experience_detected": "required",
     "first_seen": "2026-11-23T05:52:06.286785+00:00"
-  },
-  {
-    "id": "ft-9092571",
-    "source": "France Travail",
-    "title": "Chauffeur livreur de pièces automobiles H/F",
-    "company": "Non précisé",
-    "location": "67 - Hohwald",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-22T21:32:11.452Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9092571",
-    "experience_detected": "none_required",
-    "first_seen": "2026-11-22T21:34:06.397300+00:00"
   }
 ]
