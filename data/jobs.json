@@ -1,5 +1,75 @@
 [
   {
+    "id": "ft-9315451",
+    "source": "France Travail",
+    "title": "Développeur web fullstack (H/F)",
+    "company": "Leihia",
+    "location": "77 - Pontault-Combault",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "Annuel de 40000.0 Euros à 50000.0 Euros",
+    "published_at": "2026-11-29T03:26:16.262Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9315451",
+    "experience_detected": "required",
+    "first_seen": "2026-11-29T12:57:18.331783+00:00"
+  },
+  {
+    "id": "ft-9315413",
+    "source": "France Travail",
+    "title": "Développeur web fullstack (H/F)",
+    "company": "Leihia",
+    "location": "92 - Rueil-Malmaison",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "Annuel de 40000.0 Euros à 50000.0 Euros",
+    "published_at": "2026-11-29T03:26:15.927Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9315413",
+    "experience_detected": "required",
+    "first_seen": "2026-11-29T12:57:18.331785+00:00"
+  },
+  {
+    "id": "li-4479272810",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack Java React.js (H/F)",
+    "company": "Magellan",
+    "location": "Lille",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-11-29",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-react-js-h-f-at-magellan-4479272810",
+    "experience_detected": "unknown",
+    "first_seen": "2026-11-29T12:57:18.331823+00:00"
+  },
+  {
+    "id": "li-4479268961",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack Java Vues.js (H/F)",
+    "company": "Magellan",
+    "location": "Lille",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-11-29",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-vues-js-h-f-at-magellan-4479268961",
+    "experience_detected": "unknown",
+    "first_seen": "2026-11-29T12:57:18.331824+00:00"
+  },
+  {
+    "id": "li-4479812139",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack Java React.js (H/F)",
+    "company": "Magellan",
+    "location": "Issy-les-Moulineaux",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-11-29",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-react-js-h-f-at-magellan-4479812139",
+    "experience_detected": "unknown",
+    "first_seen": "2026-11-29T12:57:18.331825+00:00"
+  },
+  {
     "id": "ft-9305775",
     "source": "France Travail",
     "title": "Developpeur fullstack H/F",
@@ -1678,19 +1748,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9092571",
     "experience_detected": "none_required",
     "first_seen": "2026-11-22T21:34:06.397300+00:00"
-  },
-  {
-    "id": "ft-9090238",
-    "source": "France Travail",
-    "title": "Développeur FullStack Java H/F",
-    "company": "Non précisé",
-    "location": "93 - Noisy-le-Grand",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-22T12:15:20.850Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9090238",
-    "experience_detected": "none_required",
-    "first_seen": "2026-11-22T15:56:04.699383+00:00"
   }
 ]
