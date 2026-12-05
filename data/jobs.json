@@ -1,5 +1,33 @@
 [
   {
+    "id": "ft-9530619",
+    "source": "France Travail",
+    "title": "Développeur Fullstack - Services Financiers - Angers H/F",
+    "company": "Non précisé",
+    "location": "49 - Angers",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-05T11:44:41.010Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9530619",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-05T16:49:39.605677+00:00"
+  },
+  {
+    "id": "ft-9529252",
+    "source": "France Travail",
+    "title": "Développeur Fullstack Java / Angular - IA (H/F)",
+    "company": "Labsoft",
+    "location": "31 - Labège",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-05T11:21:29.965Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9529252",
+    "experience_detected": "required",
+    "first_seen": "2026-12-05T16:49:39.605679+00:00"
+  },
+  {
     "id": "li-4498527254",
     "source": "LinkedIn",
     "title": "Développeur Fullstack Java / React (H/F)",
@@ -1160,47 +1188,5 @@
     "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-react-js-h-f-at-magellan-4479812139",
     "experience_detected": "unknown",
     "first_seen": "2026-11-29T12:57:18.331825+00:00"
-  },
-  {
-    "id": "ft-9305775",
-    "source": "France Travail",
-    "title": "Developpeur fullstack H/F",
-    "company": "Non précisé",
-    "location": "67 - Nordheim",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-28T12:34:40.718Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9305775",
-    "experience_detected": "none_required",
-    "first_seen": "2026-11-28T16:38:14.370373+00:00"
-  },
-  {
-    "id": "ft-9303351",
-    "source": "France Travail",
-    "title": "Développeur Fullstack (H/F)",
-    "company": "SOHOFT",
-    "location": "31 - Toulouse",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-28T11:21:50.893Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9303351",
-    "experience_detected": "required",
-    "first_seen": "2026-11-28T16:38:14.370374+00:00"
-  },
-  {
-    "id": "ft-9301545",
-    "source": "France Travail",
-    "title": "Développeur-se fullstack à dominante frontend angular f/h (H/F)",
-    "company": "Non précisé",
-    "location": "77 - Montereau-sur-le-Jard",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-28T08:15:50.426Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9301545",
-    "experience_detected": "required",
-    "first_seen": "2026-11-28T16:38:14.370375+00:00"
   }
 ]
