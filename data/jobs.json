@@ -1,5 +1,33 @@
 [
   {
+    "id": "ft-9536778",
+    "source": "France Travail",
+    "title": "Développeur(se) Fullstack F/H h/f",
+    "company": "Non précisé",
+    "location": "14 - Caen",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-05T22:14:13.522Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9536778",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-06T01:29:41.743693+00:00"
+  },
+  {
+    "id": "li-4497719326",
+    "source": "LinkedIn",
+    "title": "Développeur PL/SQL Junior - Solutions Innovantes pour le BTP",
+    "company": "Free-Work",
+    "location": "Biguglia",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-05",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-pl-sql-junior-solutions-innovantes-pour-le-btp-at-free-work-4497719326",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-06T01:29:41.743775+00:00"
+  },
+  {
     "id": "ft-9530619",
     "source": "France Travail",
     "title": "Développeur Fullstack - Services Financiers - Angers H/F",
@@ -1022,48 +1050,6 @@
     "first_seen": "2026-12-01T14:23:34.556781+00:00"
   },
   {
-    "id": "ft-216ZDFN",
-    "source": "France Travail",
-    "title": "Tech Lead / Développeur Senior FullStack Java (H/F)",
-    "company": "MD2 INDUSTRIES",
-    "location": "59 - Lille",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-29T00:07:12.677Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZDFN",
-    "experience_detected": "required",
-    "first_seen": "2026-11-30T20:50:19.761047+00:00"
-  },
-  {
-    "id": "ft-216ZDDN",
-    "source": "France Travail",
-    "title": "Développeur Fullstack React / Java Spring Boot (H/F)",
-    "company": "MD2 INDUSTRIES",
-    "location": "59 - Villeneuve-d'Ascq",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-28T23:40:16.118Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZDDN",
-    "experience_detected": "required",
-    "first_seen": "2026-11-30T20:50:19.761048+00:00"
-  },
-  {
-    "id": "ft-216ZDCH",
-    "source": "France Travail",
-    "title": "Développeur Fullstack Java / Angular senior, RUN (H/F)",
-    "company": "MD2 INDUSTRIES",
-    "location": "59 - Lille",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-28T22:10:29.721Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZDCH",
-    "experience_detected": "required",
-    "first_seen": "2026-11-30T20:50:19.761049+00:00"
-  },
-  {
     "id": "li-4039342661",
     "source": "LinkedIn",
     "title": "Développeur Java Junior (H/F)",
@@ -1106,20 +1092,6 @@
     "first_seen": "2026-11-30T06:17:47.279139+00:00"
   },
   {
-    "id": "li-4054708883",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack Confirmé (H/F)",
-    "company": "Extia",
-    "location": "Paris",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-29",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-confirm%C3%A9-h-f-at-extia-4054708883",
-    "experience_detected": "unknown",
-    "first_seen": "2026-11-29T22:28:33.766811+00:00"
-  },
-  {
     "id": "ft-9315451",
     "source": "France Travail",
     "title": "Développeur web fullstack (H/F)",
@@ -1146,47 +1118,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9315413",
     "experience_detected": "required",
     "first_seen": "2026-11-29T12:57:18.331785+00:00"
-  },
-  {
-    "id": "li-4479272810",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack Java React.js (H/F)",
-    "company": "Magellan",
-    "location": "Lille",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-29",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-react-js-h-f-at-magellan-4479272810",
-    "experience_detected": "unknown",
-    "first_seen": "2026-11-29T12:57:18.331823+00:00"
-  },
-  {
-    "id": "li-4479268961",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack Java Vues.js (H/F)",
-    "company": "Magellan",
-    "location": "Lille",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-29",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-vues-js-h-f-at-magellan-4479268961",
-    "experience_detected": "unknown",
-    "first_seen": "2026-11-29T12:57:18.331824+00:00"
-  },
-  {
-    "id": "li-4479812139",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack Java React.js (H/F)",
-    "company": "Magellan",
-    "location": "Issy-les-Moulineaux",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-29",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-react-js-h-f-at-magellan-4479812139",
-    "experience_detected": "unknown",
-    "first_seen": "2026-11-29T12:57:18.331825+00:00"
   }
 ]
