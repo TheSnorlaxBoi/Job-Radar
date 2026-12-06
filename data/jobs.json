@@ -1,5 +1,33 @@
 [
   {
+    "id": "li-4437099594",
+    "source": "LinkedIn",
+    "title": "Développeur Java Fullstack Confirmé H/F",
+    "company": "Extia",
+    "location": "Lyon",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-06",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-java-fullstack-confirm%C3%A9-h-f-at-extia-4437099594",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-06T22:38:16.054938+00:00"
+  },
+  {
+    "id": "li-4336034276",
+    "source": "LinkedIn",
+    "title": "Développeur et Lead Dev Fullstack JS (AngularJS et/ou ReactJS) (H/F)",
+    "company": "Davidson consulting",
+    "location": "Lille",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-06",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-et-lead-dev-fullstack-js-angularjs-et-ou-reactjs-h-f-at-davidson-consulting-4336034276",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-06T22:38:16.054940+00:00"
+  },
+  {
     "id": "ft-9547141",
     "source": "France Travail",
     "title": "Lead Développeur Fullstack H/F",
