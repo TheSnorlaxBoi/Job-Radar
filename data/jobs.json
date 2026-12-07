@@ -1,5 +1,33 @@
 [
   {
+    "id": "ft-9553803",
+    "source": "France Travail",
+    "title": "Développeur Fullstack Java/Angular (H/F)",
+    "company": "Licorne Society",
+    "location": "93 - Noisy-le-Grand",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-07T07:15:34.943Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9553803",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-07T06:20:19.808755+00:00"
+  },
+  {
+    "id": "ft-9553800",
+    "source": "France Travail",
+    "title": "Développeur Fullstack Senior / Founding engineer (H/F)",
+    "company": "Licorne Society",
+    "location": "75 - Paris 9e Arrondissement",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-07T07:15:34.935Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9553800",
+    "experience_detected": "required",
+    "first_seen": "2026-12-07T06:20:19.808757+00:00"
+  },
+  {
     "id": "li-4437099594",
     "source": "LinkedIn",
     "title": "Développeur Java Fullstack Confirmé H/F",
@@ -1036,20 +1064,6 @@
     "first_seen": "2026-12-01T14:23:34.556774+00:00"
   },
   {
-    "id": "li-4494555050",
-    "source": "LinkedIn",
-    "title": "Développeur Full Stack Java / Angular junior (H/F)",
-    "company": "Inetum",
-    "location": "Rennes",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-30",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-full-stack-java-angular-junior-h-f-at-inetum-4494555050",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-01T14:23:34.556775+00:00"
-  },
-  {
     "id": "li-4496268050",
     "source": "LinkedIn",
     "title": "[CDI] Développeur Fullstack H/F",
@@ -1064,20 +1078,6 @@
     "first_seen": "2026-12-01T14:23:34.556777+00:00"
   },
   {
-    "id": "li-4496503310",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack PHP Symfony F/H",
-    "company": "Ciril GROUP",
-    "location": "Aix-en-Provence",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-30",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-php-symfony-f-h-at-ciril-group-4496503310",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-01T14:23:34.556778+00:00"
-  },
-  {
     "id": "li-4488889891",
     "source": "LinkedIn",
     "title": "Développeur(se) Fullstack Java Angular sénior H/F - Secteur Public Régalien",
@@ -1090,20 +1090,6 @@
     "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-se-fullstack-java-angular-s%C3%A9nior-h-f-secteur-public-r%C3%A9galien-at-open-4488889891",
     "experience_detected": "unknown",
     "first_seen": "2026-12-01T14:23:34.556779+00:00"
-  },
-  {
-    "id": "li-4495996189",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack C# / .NET (F/H)",
-    "company": "IT Link",
-    "location": "Strasbourg",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-30",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-c%23-net-f-h-at-it-link-group-4495996189",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-01T14:23:34.556780+00:00"
   },
   {
     "id": "li-4249299088",
@@ -1132,47 +1118,5 @@
     "url": "https://fr.linkedin.com/jobs/view/developpeur-fullstack-java-angular-gcp-at-skiils-4496269138",
     "experience_detected": "unknown",
     "first_seen": "2026-12-01T14:23:34.556781+00:00"
-  },
-  {
-    "id": "li-4039342661",
-    "source": "LinkedIn",
-    "title": "Développeur Java Junior (H/F)",
-    "company": "Extia",
-    "location": "Metz",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-11-30",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-java-junior-h-f-at-extia-4039342661",
-    "experience_detected": "unknown",
-    "first_seen": "2026-11-30T20:50:19.761083+00:00"
-  },
-  {
-    "id": "ft-9329367",
-    "source": "France Travail",
-    "title": "Développeur web fullstack (H/F)",
-    "company": "Leihia",
-    "location": "91 - Montlhéry",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "Annuel de 40000.0 Euros à 50000.0 Euros",
-    "published_at": "2026-11-30T03:24:53.738Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9329367",
-    "experience_detected": "required",
-    "first_seen": "2026-11-30T06:17:47.279138+00:00"
-  },
-  {
-    "id": "ft-9329327",
-    "source": "France Travail",
-    "title": "Développeur web fullstack (H/F)",
-    "company": "Leihia",
-    "location": "94 - Orly",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "Annuel de 40000.0 Euros à 50000.0 Euros",
-    "published_at": "2026-11-30T03:24:52.661Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9329327",
-    "experience_detected": "required",
-    "first_seen": "2026-11-30T06:17:47.279139+00:00"
   }
 ]
