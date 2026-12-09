@@ -1,5 +1,33 @@
 [
   {
+    "id": "ft-217LDFQ",
+    "source": "France Travail",
+    "title": "Technicien Support Applicatif / Développeur junior H/F (H/F)",
+    "company": "MATEN",
+    "location": "69 - Lyon 9e Arrondissement",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "Annuel de 26000.0 Euros à 28000.0 Euros",
+    "published_at": "2026-12-09T10:02:44.287Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217LDFQ",
+    "experience_detected": "required",
+    "first_seen": "2026-12-09T09:45:35.823886+00:00"
+  },
+  {
+    "id": "ft-9616179",
+    "source": "France Travail",
+    "title": "Développeur .NET ReactJS Fullstack - CDI (H/F)",
+    "company": "Collective.work",
+    "location": "75 - Paris",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "Annuel de 51000.0 Euros à 51000.0 Euros",
+    "published_at": "2026-12-09T09:02:51.335Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9616179",
+    "experience_detected": "required",
+    "first_seen": "2026-12-09T09:45:35.823918+00:00"
+  },
+  {
     "id": "ft-217KYBQ",
     "source": "France Travail",
     "title": "Développeur Informatique Junior (H/F)",
@@ -854,20 +882,6 @@
     "first_seen": "2026-12-03T17:51:22.882719+00:00"
   },
   {
-    "id": "li-4368591516",
-    "source": "LinkedIn",
-    "title": "Développeur Java fullstack F/H",
-    "company": "Devoteam",
-    "location": "Levallois-Perret",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-02",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-java-fullstack-f-h-at-devoteam-4368591516",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-03T17:51:22.882721+00:00"
-  },
-  {
     "id": "li-4497195231",
     "source": "LinkedIn",
     "title": "Développeur Fullstack (React/Java) H/F",
@@ -882,20 +896,6 @@
     "first_seen": "2026-12-03T17:51:22.882722+00:00"
   },
   {
-    "id": "ft-217CXJM",
-    "source": "France Travail",
-    "title": "Développeur C/C++ Junior (H/F)",
-    "company": "CLEEVEN",
-    "location": "06 - BIOT",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "Annuel de 30000.0 Euros à 35000.0 Euros",
-    "published_at": "2026-12-02T08:32:28.696Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217CXJM",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-02T13:35:18.649252+00:00"
-  },
-  {
     "id": "ft-9425578",
     "source": "France Travail",
     "title": "Développeur Senior Fullstack- Java / JSF (H/F)",
@@ -908,75 +908,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9425578",
     "experience_detected": "required",
     "first_seen": "2026-12-02T13:35:18.649277+00:00"
-  },
-  {
-    "id": "ft-9395832",
-    "source": "France Travail",
-    "title": "Développeur web fullstack (H/F)",
-    "company": "Leihia",
-    "location": "78 - Vélizy-Villacoublay",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "Annuel de 40000.0 Euros à 50000.0 Euros",
-    "published_at": "2026-12-02T03:26:35.666Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9395832",
-    "experience_detected": "required",
-    "first_seen": "2026-12-02T13:35:18.649278+00:00"
-  },
-  {
-    "id": "ft-9395816",
-    "source": "France Travail",
-    "title": "Développeur web fullstack (H/F)",
-    "company": "Leihia",
-    "location": "91 - Bures-sur-Yvette",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "Annuel de 40000.0 Euros à 50000.0 Euros",
-    "published_at": "2026-12-02T03:26:34.044Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9395816",
-    "experience_detected": "required",
-    "first_seen": "2026-12-02T13:35:18.649279+00:00"
-  },
-  {
-    "id": "li-4495175775",
-    "source": "LinkedIn",
-    "title": "Analyste Développeur COBOL Junior – Applications et Solutions Bancaires (H/F)",
-    "company": "CITECH",
-    "location": "Strasbourg",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-02",
-    "url": "https://fr.linkedin.com/jobs/view/analyste-d%C3%A9veloppeur-cobol-junior-%E2%80%93-applications-et-solutions-bancaires-h-f-at-citech-4495175775",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-02T13:35:18.649334+00:00"
-  },
-  {
-    "id": "li-4487128996",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack Java / Angular - Annecy",
-    "company": "Qim info",
-    "location": "Annecy et périphérie",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-02",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-angular-annecy-at-qim-info-4487128996",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-02T13:35:18.649335+00:00"
-  },
-  {
-    "id": "li-4470893850",
-    "source": "LinkedIn",
-    "title": "Développeur fullstack Java/Angular (H/F)",
-    "company": "Infotel",
-    "location": "Aix-en-Provence",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-02",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-angular-h-f-at-infotel-4470893850",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-02T13:35:18.649338+00:00"
   }
 ]
