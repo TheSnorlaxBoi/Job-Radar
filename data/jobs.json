@@ -768,47 +768,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9547141",
     "experience_detected": "none_required",
     "first_seen": "2026-12-06T12:53:46.503014+00:00"
-  },
-  {
-    "id": "ft-9536778",
-    "source": "France Travail",
-    "title": "Développeur(se) Fullstack F/H h/f",
-    "company": "Non précisé",
-    "location": "14 - Caen",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-05T22:14:13.522Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9536778",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-06T01:29:41.743693+00:00"
-  },
-  {
-    "id": "ft-9530619",
-    "source": "France Travail",
-    "title": "Développeur Fullstack - Services Financiers - Angers H/F",
-    "company": "Non précisé",
-    "location": "49 - Angers",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-05T11:44:41.010Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9530619",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-05T16:49:39.605677+00:00"
-  },
-  {
-    "id": "ft-9529252",
-    "source": "France Travail",
-    "title": "Développeur Fullstack Java / Angular - IA (H/F)",
-    "company": "Labsoft",
-    "location": "31 - Labège",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-05T11:21:29.965Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9529252",
-    "experience_detected": "required",
-    "first_seen": "2026-12-05T16:49:39.605679+00:00"
   }
 ]
