@@ -1,5 +1,33 @@
 [
   {
+    "id": "ft-9808916",
+    "source": "France Travail",
+    "title": "Chauffeur Livreur de pièces automobiles H/F",
+    "company": "Non précisé",
+    "location": "25 - Fesches-le-Châtel",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-15T21:33:06.216Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9808916",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-16T09:06:49.828436+00:00"
+  },
+  {
+    "id": "ft-9808859",
+    "source": "France Travail",
+    "title": "Chauffeur livreur de pièces automobiles H/F",
+    "company": "Non précisé",
+    "location": "67 - Hohwald",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-15T21:33:03.910Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9808859",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-16T09:06:49.828437+00:00"
+  },
+  {
     "id": "ft-9781209",
     "source": "France Travail",
     "title": "Développeur FULLSTACK (Web) H/F",
@@ -40,20 +68,6 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9650546",
     "experience_detected": "none_required",
     "first_seen": "2026-12-15T18:24:25.088186+00:00"
-  },
-  {
-    "id": "ft-9610784",
-    "source": "France Travail",
-    "title": "DÉVELOPPEUR FULLSTACK PHP (H/F)",
-    "company": "Randstad professional",
-    "location": "38 - Meylan",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-09T04:00:38.663Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9610784",
-    "experience_detected": "required",
-    "first_seen": "2026-12-15T18:24:25.088187+00:00"
   },
   {
     "id": "li-4493791709",
@@ -602,20 +616,6 @@
     "first_seen": "2026-12-10T19:14:42.829011+00:00"
   },
   {
-    "id": "li-4498328287",
-    "source": "LinkedIn",
-    "title": "Développeur Java Fullstack confirmé (h/f)",
-    "company": "Free-Work",
-    "location": "Orléans",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-09",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-java-fullstack-confirm%C3%A9-h-f-at-free-work-4498328287",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-10T19:14:42.829012+00:00"
-  },
-  {
     "id": "ft-9642884",
     "source": "France Travail",
     "title": "Développeur web junior (Cloud & Data) H/F",
@@ -712,61 +712,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217LDFQ",
     "experience_detected": "required",
     "first_seen": "2026-12-09T09:45:35.823886+00:00"
-  },
-  {
-    "id": "ft-9616179",
-    "source": "France Travail",
-    "title": "Développeur .NET ReactJS Fullstack - CDI (H/F)",
-    "company": "Collective.work",
-    "location": "75 - Paris",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "Annuel de 51000.0 Euros à 51000.0 Euros",
-    "published_at": "2026-12-09T09:02:51.335Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9616179",
-    "experience_detected": "required",
-    "first_seen": "2026-12-09T09:45:35.823918+00:00"
-  },
-  {
-    "id": "ft-217KYBQ",
-    "source": "France Travail",
-    "title": "Développeur Informatique Junior (H/F)",
-    "company": "MECANIQUE BAUMOISE DE PRECISION",
-    "location": "25 - Autechaux",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-09T00:02:12.856Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217KYBQ",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-08T23:07:56.488356+00:00"
-  },
-  {
-    "id": "ft-9603315",
-    "source": "France Travail",
-    "title": "Développeur FullStack Java H/F",
-    "company": "Michael Page",
-    "location": "93 - Noisy-le-Grand",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "Annuel de 55000.0 Euros à 65000.0 Euros",
-    "published_at": "2026-12-08T23:32:34.036Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9603315",
-    "experience_detected": "required",
-    "first_seen": "2026-12-08T23:07:56.488381+00:00"
-  },
-  {
-    "id": "ft-9601704",
-    "source": "France Travail",
-    "title": "Développeur -se Fullstack (H/F) - Rouen",
-    "company": "Non précisé",
-    "location": "76 - Bouelles",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-08T21:32:13.230Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9601704",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-08T23:07:56.488382+00:00"
   }
 ]
