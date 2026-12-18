@@ -1,5 +1,19 @@
 [
   {
+    "id": "ft-9910389",
+    "source": "France Travail",
+    "title": "DÉVELOPPEUR(EUSE) JUNIOR POWER PLATEFORM - H/F",
+    "company": "DGA Tech France Travail",
+    "location": "69 - Lyon 9e Arrondissement",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "Annuel de 38000.0 Euros à 45000.0 Euros",
+    "published_at": "2026-12-18T19:33:56.496Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9910389",
+    "experience_detected": "required",
+    "first_seen": "2026-12-18T23:21:15.682169+00:00"
+  },
+  {
     "id": "ft-9903775",
     "source": "France Travail",
     "title": "Développeur(euse) / Développeur confirmé Java fullstack H/F",
@@ -614,19 +628,5 @@
     "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeuse-d%C3%A9veloppeur-java-fullstack-at-sogeti-4315357314",
     "experience_detected": "unknown",
     "first_seen": "2026-12-14T03:17:19.195751+00:00"
-  },
-  {
-    "id": "ft-9709100",
-    "source": "France Travail",
-    "title": "Chauffeur livreur de pièces automobiles H/F",
-    "company": "Non précisé",
-    "location": "67 - Hohwald",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-11T21:32:12.297Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9709100",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-12T05:08:53.937488+00:00"
   }
 ]
