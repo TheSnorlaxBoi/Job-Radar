@@ -1,5 +1,33 @@
 [
   {
+    "id": "ft-9903775",
+    "source": "France Travail",
+    "title": "Développeur(euse) / Développeur confirmé Java fullstack H/F",
+    "company": "Non précisé",
+    "location": "16 - Aussac-Vadalle",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-18T12:24:23.617Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9903775",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-18T17:24:33.972905+00:00"
+  },
+  {
+    "id": "li-4503974087",
+    "source": "LinkedIn",
+    "title": "EXPERT DEVELOPPEUR FULL STACK JUNIOR H/F/NB",
+    "company": "NRJ GROUP",
+    "location": "Paris",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-18",
+    "url": "https://fr.linkedin.com/jobs/view/expert-developpeur-full-stack-junior-h-f-nb-at-nrj-group-4503974087",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-18T17:24:33.973030+00:00"
+  },
+  {
     "id": "ft-217TKJW",
     "source": "France Travail",
     "title": "Un(e) CONDUCTEUR(TRICE) de véhicules super-Lourd (H/F)",
