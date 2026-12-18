@@ -1,5 +1,19 @@
 [
   {
+    "id": "ft-9879530",
+    "source": "France Travail",
+    "title": "Developpeur Fullstack JAVA / ANGULAR H/F",
+    "company": "AKKODIS",
+    "location": "83 - Toulon",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "Annuel de 40000.0 Euros à 45000.0 Euros",
+    "published_at": "2026-12-17T23:31:21.016Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9879530",
+    "experience_detected": "required",
+    "first_seen": "2026-12-18T03:59:16.894061+00:00"
+  },
+  {
     "id": "ft-217TMLF",
     "source": "France Travail",
     "title": "Développeur fullstack Java / Angular (H/F)",
@@ -572,75 +586,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9709100",
     "experience_detected": "none_required",
     "first_seen": "2026-12-12T05:08:53.937488+00:00"
-  },
-  {
-    "id": "li-4450307776",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack Vue.js / PHP (H/F)",
-    "company": "Scalian",
-    "location": "Rennes",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-11",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-vue-js-php-h-f-at-scalian-4450307776",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-12T05:08:53.937491+00:00"
-  },
-  {
-    "id": "li-4501337472",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack - Services Financiers - Angers",
-    "company": "Sopra Steria",
-    "location": "Angers",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-11",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-services-financiers-angers-at-sopra-steria-4501337472",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-12T05:08:53.937492+00:00"
-  },
-  {
-    "id": "li-4423501727",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack - Angular / Node (H/F)",
-    "company": "Scalian",
-    "location": "Montpellier",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-11",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-angular-node-h-f-at-scalian-4423501727",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-12T05:08:53.937493+00:00"
-  },
-  {
-    "id": "li-4469336161",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack Java / Angular - H/F",
-    "company": "Alteca",
-    "location": "Lille",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-11",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-angular-h-f-at-alteca-4469336161",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-12T05:08:53.937495+00:00"
-  },
-  {
-    "id": "li-4501325290",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack .NET / C# (H/F) - 42 - CDI",
-    "company": "Mindquest",
-    "location": "Saint-Étienne",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-11",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-net-c%23-h-f-42-cdi-at-mindquest-4501325290",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-12T05:08:53.937496+00:00"
   }
 ]
