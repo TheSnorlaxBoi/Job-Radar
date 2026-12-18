@@ -1,5 +1,19 @@
 [
   {
+    "id": "ft-217TKJW",
+    "source": "France Travail",
+    "title": "Un(e) CONDUCTEUR(TRICE) de véhicules super-Lourd (H/F)",
+    "company": "OLANO SERVICES",
+    "location": "62 - Carvin",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-17T16:59:17.108Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217TKJW",
+    "experience_detected": "required",
+    "first_seen": "2026-12-18T10:27:12.650383+00:00"
+  },
+  {
     "id": "ft-9879530",
     "source": "France Travail",
     "title": "Developpeur Fullstack JAVA / ANGULAR H/F",
