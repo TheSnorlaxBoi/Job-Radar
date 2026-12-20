@@ -1,5 +1,47 @@
 [
   {
+    "id": "ft-9952089",
+    "source": "France Travail",
+    "title": "Développeur Senior Fullstack- Java / JSF (H/F)",
+    "company": "Act Digital France",
+    "location": "44 - Nantes",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-20T11:21:25.203Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9952089",
+    "experience_detected": "required",
+    "first_seen": "2026-12-20T16:51:53.501670+00:00"
+  },
+  {
+    "id": "li-4479272810",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack Java React.js (H/F)",
+    "company": "Magellan",
+    "location": "Lille",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-20",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-react-js-h-f-at-magellan-4479272810",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-20T16:51:53.501750+00:00"
+  },
+  {
+    "id": "li-4488133383",
+    "source": "LinkedIn",
+    "title": "Développeur JAVA Fullstack/IA H/F – Lille",
+    "company": "Smile",
+    "location": "Lille",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-19",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-java-fullstack-ia-h-f-%E2%80%93-lille-at-smile-4488133383",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-20T16:51:53.501751+00:00"
+  },
+  {
     "id": "ft-9934558",
     "source": "France Travail",
     "title": "EXPERT DEVELOPPEUR FULL STACK JUNIOR H/F/NB",
