@@ -1,5 +1,47 @@
 [
   {
+    "id": "ft-217WDRH",
+    "source": "France Travail",
+    "title": "EXPERT DEVELOPPEUR FULL STACK JUNIOR H/F/NB (H/F)",
+    "company": "NRJ GROUP",
+    "location": "75 - PARIS",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-21T11:15:29.540Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217WDRH",
+    "experience_detected": "required",
+    "first_seen": "2026-12-21T17:35:29.621739+00:00"
+  },
+  {
+    "id": "ft-9964279",
+    "source": "France Travail",
+    "title": "un développeur ERP / fullstack - Fondation Terre de Liens (H/F)",
+    "company": "Terre de Liens",
+    "location": "26 - Crest",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "Annuel de 37000.0 Euros à 42000.0 Euros",
+    "published_at": "2026-12-21T18:30:56.862Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9964279",
+    "experience_detected": "required",
+    "first_seen": "2026-12-21T17:35:29.621775+00:00"
+  },
+  {
+    "id": "ft-9962394",
+    "source": "France Travail",
+    "title": "Lead Développeur Fullstack H/F",
+    "company": "Non précisé",
+    "location": "44 - Nantes",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-21T13:01:50.272Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9962394",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-21T17:35:29.621778+00:00"
+  },
+  {
     "id": "li-4502837626",
     "source": "LinkedIn",
     "title": "Développeur fullstack Java/Angular (H/F)",
