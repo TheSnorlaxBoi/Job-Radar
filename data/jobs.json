@@ -1,5 +1,33 @@
 [
   {
+    "id": "ft-0032492",
+    "source": "France Travail",
+    "title": "Développeur C++ Junior H/F",
+    "company": "CN Amirault",
+    "location": "34 - Montpellier",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "Annuel de 38000.0 Euros à 45000.0 Euros",
+    "published_at": "2026-12-23T23:31:54.677Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0032492",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-23T23:57:15.189254+00:00"
+  },
+  {
+    "id": "li-4504681745",
+    "source": "LinkedIn",
+    "title": "Développeur C# / .NET / WPF Junior (H/F)",
+    "company": "ACENSI",
+    "location": "Strasbourg",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-23",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-c%23-net-wpf-junior-h-f-at-acensi-4504681745",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-23T23:57:15.189352+00:00"
+  },
+  {
     "id": "ft-0026045",
     "source": "France Travail",
     "title": "Développeur Fullstack Java/Angular - IA Générative H/F",
