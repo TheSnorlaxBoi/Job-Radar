@@ -1,5 +1,47 @@
 [
   {
+    "id": "ft-0026045",
+    "source": "France Travail",
+    "title": "Développeur Fullstack Java/Angular - IA Générative H/F",
+    "company": "Non précisé",
+    "location": "92 - Hauts-de-Seine",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-23T12:26:55.901Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0026045",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-23T18:40:33.126742+00:00"
+  },
+  {
+    "id": "li-4505986604",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack - Java - F/H",
+    "company": "Ciril GROUP",
+    "location": "Villeurbanne",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-23",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-f-h-at-ciril-group-4505986604",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-23T18:40:33.126820+00:00"
+  },
+  {
+    "id": "li-4504694203",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack Java / React",
+    "company": "skiils",
+    "location": "Suresnes",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-23",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-react-at-skiils-4504694203",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-23T18:40:33.126821+00:00"
+  },
+  {
     "id": "ft-0006055",
     "source": "France Travail",
     "title": "Ingénieur développeur fullstack Java/Angular - Services Financiers - Angers (H/F)",
@@ -880,47 +922,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9849199",
     "experience_detected": "required",
     "first_seen": "2026-12-17T04:43:19.409753+00:00"
-  },
-  {
-    "id": "ft-9832440",
-    "source": "France Travail",
-    "title": "Développeur / Développeuse Fullstack PHP / Laravel / Vue.js (H/F)",
-    "company": "Agixis",
-    "location": "69 - Villeurbanne",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-16T11:29:47.687Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9832440",
-    "experience_detected": "required",
-    "first_seen": "2026-12-16T20:47:59.286794+00:00"
-  },
-  {
-    "id": "ft-9832436",
-    "source": "France Travail",
-    "title": "Développeur / Développeuse Fullstack Java& JavaScript (React / Vue / Angular) (H/F)",
-    "company": "Agixis",
-    "location": "69 - Villeurbanne",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-16T11:29:47.682Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9832436",
-    "experience_detected": "required",
-    "first_seen": "2026-12-16T20:47:59.286796+00:00"
-  },
-  {
-    "id": "ft-9832434",
-    "source": "France Travail",
-    "title": "Développeur / Développeuse Fullstack .Net & JavaScript (React / Vue / Angular) (H/F)",
-    "company": "Agixis",
-    "location": "69 - Villeurbanne",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-16T11:29:47.680Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9832434",
-    "experience_detected": "required",
-    "first_seen": "2026-12-16T20:47:59.286797+00:00"
   }
 ]
