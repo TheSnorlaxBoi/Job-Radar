@@ -1,5 +1,19 @@
 [
   {
+    "id": "ft-9999158",
+    "source": "France Travail",
+    "title": "Convoyeur automobile H/F",
+    "company": "Non précisé",
+    "location": "44 - Nantes",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-22T21:32:21.794Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9999158",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-23T00:10:14.687474+00:00"
+  },
+  {
     "id": "ft-217XQPK",
     "source": "France Travail",
     "title": "Développeur fullstack (H/F)",
@@ -714,20 +728,6 @@
     "first_seen": "2026-12-17T04:43:19.409753+00:00"
   },
   {
-    "id": "li-4503041450",
-    "source": "LinkedIn",
-    "title": "Développeur / Développeuse Fullstack PHP / Laravel / Vue.js",
-    "company": "Agixis",
-    "location": "Villeurbanne",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-16",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-d%C3%A9veloppeuse-fullstack-php-laravel-vue-js-at-agixis-4503041450",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-17T04:43:19.409811+00:00"
-  },
-  {
     "id": "ft-9832440",
     "source": "France Travail",
     "title": "Développeur / Développeuse Fullstack PHP / Laravel / Vue.js (H/F)",
@@ -768,75 +768,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9832434",
     "experience_detected": "required",
     "first_seen": "2026-12-16T20:47:59.286797+00:00"
-  },
-  {
-    "id": "li-4498296885",
-    "source": "LinkedIn",
-    "title": "Développeur C# .Net Fullstack Angular ou React JS (H/F)",
-    "company": "Algofi",
-    "location": "Ville de Paris",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-16",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-c%23-net-fullstack-angular-ou-react-js-h-f-at-algofi-4498296885",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-16T20:47:59.286890+00:00"
-  },
-  {
-    "id": "li-4474787544",
-    "source": "LinkedIn",
-    "title": "Développeur .NET / C# Fullstack (F/H)",
-    "company": "Groupe SII",
-    "location": "Strasbourg",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-16",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-net-c%23-fullstack-f-h-at-groupe-sii-4474787544",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-16T20:47:59.286891+00:00"
-  },
-  {
-    "id": "li-4494008314",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack Node.js H/F",
-    "company": "NEXTON",
-    "location": "Lille",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-16",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-node-js-h-f-at-nexton-4494008314",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-16T20:47:59.286892+00:00"
-  },
-  {
-    "id": "ft-9808916",
-    "source": "France Travail",
-    "title": "Chauffeur Livreur de pièces automobiles H/F",
-    "company": "Non précisé",
-    "location": "25 - Fesches-le-Châtel",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-15T21:33:06.216Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9808916",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-16T09:06:49.828436+00:00"
-  },
-  {
-    "id": "ft-9808859",
-    "source": "France Travail",
-    "title": "Chauffeur livreur de pièces automobiles H/F",
-    "company": "Non précisé",
-    "location": "67 - Hohwald",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-15T21:33:03.910Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9808859",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-16T09:06:49.828437+00:00"
   }
 ]
