@@ -1,5 +1,75 @@
 [
   {
+    "id": "li-4506185800",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack - Services Financiers - Angers",
+    "company": "EngRadar",
+    "location": "Angers",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-24",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-services-financiers-angers-at-engradar-4506185800",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-24T21:01:06.465089+00:00"
+  },
+  {
+    "id": "li-4506198232",
+    "source": "LinkedIn",
+    "title": "Ingénieur développeur fullstack Java/Angular - Services Financiers - Angers",
+    "company": "EngRadar",
+    "location": "Angers",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-24",
+    "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-d%C3%A9veloppeur-fullstack-java-angular-services-financiers-angers-at-engradar-4506198232",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-24T21:01:06.465091+00:00"
+  },
+  {
+    "id": "li-4329282386",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack F/H",
+    "company": "Onepoint",
+    "location": "Nantes",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-24",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-f-h-at-onepoint-4329282386",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-24T21:01:06.465092+00:00"
+  },
+  {
+    "id": "li-4481700588",
+    "source": "LinkedIn",
+    "title": "Développeur Senior Fullstack Java Angular (H/F)",
+    "company": "Davidson consulting",
+    "location": "Lille",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-24",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-senior-fullstack-java-angular-h-f-at-davidson-consulting-4481700588",
+    "experience_detected": "required",
+    "first_seen": "2026-12-24T21:01:06.465093+00:00"
+  },
+  {
+    "id": "li-4368591516",
+    "source": "LinkedIn",
+    "title": "Développeur Java fullstack F/H",
+    "company": "Devoteam",
+    "location": "Levallois-Perret",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-24",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-java-fullstack-f-h-at-devoteam-4368591516",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-24T21:01:06.465094+00:00"
+  },
+  {
     "id": "ft-0050493",
     "source": "France Travail",
     "title": "Sénior développeur fullstack JS - AI Augmented F/H",
@@ -952,20 +1022,6 @@
     "first_seen": "2026-12-18T17:24:33.973030+00:00"
   },
   {
-    "id": "ft-217TKJW",
-    "source": "France Travail",
-    "title": "Un(e) CONDUCTEUR(TRICE) de véhicules super-Lourd (H/F)",
-    "company": "OLANO SERVICES",
-    "location": "62 - Carvin",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-17T16:59:17.108Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217TKJW",
-    "experience_detected": "required",
-    "first_seen": "2026-12-18T10:27:12.650383+00:00"
-  },
-  {
     "id": "ft-9879530",
     "source": "France Travail",
     "title": "Developpeur Fullstack JAVA / ANGULAR H/F",
@@ -978,19 +1034,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9879530",
     "experience_detected": "required",
     "first_seen": "2026-12-18T03:59:16.894061+00:00"
-  },
-  {
-    "id": "ft-217TMLF",
-    "source": "France Travail",
-    "title": "Développeur fullstack Java / Angular (H/F)",
-    "company": "AMILTONE",
-    "location": "79 - NIORT",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "Annuel de 38000.0 Euros à 46000.0 Euros",
-    "published_at": "2026-12-17T18:48:55.095Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217TMLF",
-    "experience_detected": "required",
-    "first_seen": "2026-12-17T20:17:44.146620+00:00"
   }
 ]
