@@ -1,5 +1,19 @@
 [
   {
+    "id": "ft-0038344",
+    "source": "France Travail",
+    "title": "Analyste Développeur Fullstack Java/Angular (H/F)",
+    "company": "Groupe Talents Handicap",
+    "location": "63 - Puy-de-Dôme",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-24T03:28:02.400Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0038344",
+    "experience_detected": "required",
+    "first_seen": "2026-12-24T05:22:00.677541+00:00"
+  },
+  {
     "id": "ft-0032492",
     "source": "France Travail",
     "title": "Développeur C++ Junior H/F",
@@ -894,61 +908,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9865801",
     "experience_detected": "required",
     "first_seen": "2026-12-17T14:52:24.458892+00:00"
-  },
-  {
-    "id": "li-4501666740",
-    "source": "LinkedIn",
-    "title": "Analyste Développeur COBOL Junior – Applications et Solutions Bancaires (H/F)",
-    "company": "CITECH",
-    "location": "Strasbourg",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-17",
-    "url": "https://fr.linkedin.com/jobs/view/analyste-d%C3%A9veloppeur-cobol-junior-%E2%80%93-applications-et-solutions-bancaires-h-f-at-citech-4501666740",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-17T14:52:24.458971+00:00"
-  },
-  {
-    "id": "ft-9849887",
-    "source": "France Travail",
-    "title": "Développeur/se - Java Fullstack - Services Financiers - Bordeaux (H/F)",
-    "company": "SOPRA STERIA GROUP",
-    "location": "33 - Bordeaux",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-17T04:31:00.623Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9849887",
-    "experience_detected": "required",
-    "first_seen": "2026-12-17T04:43:19.409751+00:00"
-  },
-  {
-    "id": "ft-9849884",
-    "source": "France Travail",
-    "title": "Ingénieur développeur fullstack Java/Angular - Services Financiers - Angers (H/F)",
-    "company": "SOPRA STERIA GROUP",
-    "location": "49 - Angers",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-17T04:31:00.619Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9849884",
-    "experience_detected": "required",
-    "first_seen": "2026-12-17T04:43:19.409752+00:00"
-  },
-  {
-    "id": "ft-9849199",
-    "source": "France Travail",
-    "title": "Développeur FullStack (Node.js, TypeScript, React.js) - Rennes (H/F)",
-    "company": "Forums Talents Handicap",
-    "location": "35 - Rennes",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-17T04:06:32.446Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9849199",
-    "experience_detected": "required",
-    "first_seen": "2026-12-17T04:43:19.409753+00:00"
   }
 ]
