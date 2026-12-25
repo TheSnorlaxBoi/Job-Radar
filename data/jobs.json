@@ -1,5 +1,33 @@
 [
   {
+    "id": "ft-0071937",
+    "source": "France Travail",
+    "title": "Développeur/se - Java Fullstack - Services Financiers - Bordeaux H/F",
+    "company": "Non précisé",
+    "location": "33 - Bordeaux",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-25T12:05:59.214Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0071937",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-25T15:28:58.096821+00:00"
+  },
+  {
+    "id": "ft-0070815",
+    "source": "France Travail",
+    "title": "Développeur FullStack Java H/F",
+    "company": "Non précisé",
+    "location": "93 - Noisy-le-Grand",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-25T12:05:12.377Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0070815",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-25T15:28:58.096822+00:00"
+  },
+  {
     "id": "ft-0060236",
     "source": "France Travail",
     "title": "DÉVELOPPEUR FULLSTACK JAVA/ANGULAR (H/F)",
@@ -894,19 +922,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9910389",
     "experience_detected": "required",
     "first_seen": "2026-12-18T23:21:15.682169+00:00"
-  },
-  {
-    "id": "ft-9903775",
-    "source": "France Travail",
-    "title": "Développeur(euse) / Développeur confirmé Java fullstack H/F",
-    "company": "Non précisé",
-    "location": "16 - Aussac-Vadalle",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-18T12:24:23.617Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9903775",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-18T17:24:33.972905+00:00"
   }
 ]
