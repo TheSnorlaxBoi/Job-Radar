@@ -1,5 +1,47 @@
 [
   {
+    "id": "li-4506604748",
+    "source": "LinkedIn",
+    "title": "Développeur FullStack H/F",
+    "company": "Kicklox",
+    "location": "Nantes",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-26",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-h-f-at-kicklox-4506604748",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-26T19:56:23.915213+00:00"
+  },
+  {
+    "id": "li-4506618169",
+    "source": "LinkedIn",
+    "title": "Développeur FullStack H/F",
+    "company": "Kicklox",
+    "location": "Nantes",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-26",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-h-f-at-kicklox-4506618169",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-26T19:56:23.915214+00:00"
+  },
+  {
+    "id": "li-4463054269",
+    "source": "LinkedIn",
+    "title": "Développeur fullstack F/H",
+    "company": "Onepoint",
+    "location": "Toulouse",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-26",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-f-h-at-onepoint-4463054269",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-26T19:56:23.915216+00:00"
+  },
+  {
     "id": "li-4490320958",
     "source": "LinkedIn",
     "title": "Développeur Fullstack Java / Angular F/H",
