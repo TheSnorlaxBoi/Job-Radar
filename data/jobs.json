@@ -1,5 +1,19 @@
 [
   {
+    "id": "ft-0077678",
+    "source": "France Travail",
+    "title": "Ingénieur développeur fullstack Java/Angular - Services Financiers - Angers (H/F)",
+    "company": "Forums Talents Handicap",
+    "location": "49 - Angers",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-26T04:00:21.785Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0077678",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-26T04:40:29.509103+00:00"
+  },
+  {
     "id": "li-4482087758",
     "source": "LinkedIn",
     "title": "Développeur Fullstack Python / React (H/F)",
@@ -910,20 +924,6 @@
     "first_seen": "2026-12-20T16:51:53.501750+00:00"
   },
   {
-    "id": "li-4488133383",
-    "source": "LinkedIn",
-    "title": "Développeur JAVA Fullstack/IA H/F – Lille",
-    "company": "Smile",
-    "location": "Lille",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-19",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-java-fullstack-ia-h-f-%E2%80%93-lille-at-smile-4488133383",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-20T16:51:53.501751+00:00"
-  },
-  {
     "id": "ft-9934558",
     "source": "France Travail",
     "title": "EXPERT DEVELOPPEUR FULL STACK JUNIOR H/F/NB",
@@ -936,61 +936,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9934558",
     "experience_detected": "none_required",
     "first_seen": "2026-12-19T16:32:38.838687+00:00"
-  },
-  {
-    "id": "li-4484936434",
-    "source": "LinkedIn",
-    "title": "Développeur Java fullstack (FR)",
-    "company": "Extia",
-    "location": "Lille",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-19",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-java-fullstack-fr-at-extia-4484936434",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-19T16:32:38.838788+00:00"
-  },
-  {
-    "id": "li-4479292059",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack Java/ Angular (H/F)",
-    "company": "Magellan",
-    "location": "Lille",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-19",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-angular-h-f-at-magellan-4479292059",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-19T16:32:38.838789+00:00"
-  },
-  {
-    "id": "li-4479296003",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack .Net/React (H/F)",
-    "company": "Magellan",
-    "location": "Lille",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-19",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-net-react-h-f-at-magellan-4479296003",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-19T16:32:38.838790+00:00"
-  },
-  {
-    "id": "li-4477371959",
-    "source": "LinkedIn",
-    "title": "Développeur(se) Java Fullstack F/H",
-    "company": "Atos",
-    "location": "Lyon",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-19",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-se-java-fullstack-f-h-at-atos-4477371959",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-19T16:32:38.838794+00:00"
   }
 ]
