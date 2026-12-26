@@ -1,5 +1,61 @@
 [
   {
+    "id": "li-4490320958",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack Java / Angular F/H",
+    "company": "VISEO",
+    "location": "Lyon",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-26",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-angular-f-h-at-viseo-4490320958",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-26T14:40:59.927572+00:00"
+  },
+  {
+    "id": "li-4490320978",
+    "source": "LinkedIn",
+    "title": "Développeur fullstack F/H",
+    "company": "VISEO",
+    "location": "Grenoble",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-26",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-f-h-at-viseo-4490320978",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-26T14:40:59.927573+00:00"
+  },
+  {
+    "id": "li-4505251509",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack Java/Angular",
+    "company": "Leonar",
+    "location": "Noisy-le-Grand",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-25",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-angular-at-leonar-4505251509",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-26T14:40:59.927574+00:00"
+  },
+  {
+    "id": "li-4505255370",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack Senior / Founding engineer (H/F)",
+    "company": "Leonar",
+    "location": "Paris",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-25",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-senior-founding-engineer-h-f-at-leonar-4505255370",
+    "experience_detected": "required",
+    "first_seen": "2026-12-26T14:40:59.927575+00:00"
+  },
+  {
     "id": "ft-0077678",
     "source": "France Travail",
     "title": "Ingénieur développeur fullstack Java/Angular - Services Financiers - Angers (H/F)",
@@ -922,19 +978,5 @@
     "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-react-js-h-f-at-magellan-4479272810",
     "experience_detected": "unknown",
     "first_seen": "2026-12-20T16:51:53.501750+00:00"
-  },
-  {
-    "id": "ft-9934558",
-    "source": "France Travail",
-    "title": "EXPERT DEVELOPPEUR FULL STACK JUNIOR H/F/NB",
-    "company": "Non précisé",
-    "location": "75 - Paris",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-19T12:06:56.260Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9934558",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-19T16:32:38.838687+00:00"
   }
 ]
