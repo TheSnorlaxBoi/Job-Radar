@@ -1,5 +1,47 @@
 [
   {
+    "id": "ft-0089313",
+    "source": "France Travail",
+    "title": "Développeur/se confirmé - Fullstack Java/Angular - Services Financiers - Lyon (H/F)",
+    "company": "Forums Talents Handicap",
+    "location": "69 - Lyon 1er Arrondissement",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-27T04:04:59.379Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0089313",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-27T04:25:57.180369+00:00"
+  },
+  {
+    "id": "ft-0089312",
+    "source": "France Travail",
+    "title": "Développeur(se) Fullstack Java & Cloud - Aéroline - Bordeaux (H/F)",
+    "company": "Forums Talents Handicap",
+    "location": "33 - Bordeaux",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-27T04:04:59.383Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0089312",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-27T04:25:57.180370+00:00"
+  },
+  {
+    "id": "li-4488520982",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack Java / Vue ou React - F/H",
+    "company": "Niji",
+    "location": "La Madeleine",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-26",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-vue-ou-react-f-h-at-niji-4488520982",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-27T04:25:57.180469+00:00"
+  },
+  {
     "id": "li-4506604748",
     "source": "LinkedIn",
     "title": "Développeur FullStack H/F",
@@ -1006,19 +1048,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9952089",
     "experience_detected": "required",
     "first_seen": "2026-12-20T16:51:53.501670+00:00"
-  },
-  {
-    "id": "li-4479272810",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack Java React.js (H/F)",
-    "company": "Magellan",
-    "location": "Lille",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-20",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-react-js-h-f-at-magellan-4479272810",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-20T16:51:53.501750+00:00"
   }
 ]
