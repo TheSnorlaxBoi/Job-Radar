@@ -1,5 +1,75 @@
 [
   {
+    "id": "ft-0116140",
+    "source": "France Travail",
+    "title": "Développeur Fullstack Java/Angular (H/F)",
+    "company": "Licorne Society",
+    "location": "93 - Noisy-le-Grand",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-28T20:58:23.794Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0116140",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-29T12:00:36.203957+00:00"
+  },
+  {
+    "id": "ft-0116139",
+    "source": "France Travail",
+    "title": "Développeur Fullstack Senior / Founding engineer (H/F)",
+    "company": "Licorne Society",
+    "location": "75 - Paris 9e Arrondissement",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-28T20:58:23.798Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0116139",
+    "experience_detected": "required",
+    "first_seen": "2026-12-29T12:00:36.203958+00:00"
+  },
+  {
+    "id": "li-4496332029",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack Java Angular (H/F)",
+    "company": "Algofi",
+    "location": "Ville de Paris",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-29",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-angular-h-f-at-algofi-4496332029",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-29T12:00:36.204013+00:00"
+  },
+  {
+    "id": "li-4492087932",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack Java – Solutions IA & Automatisation H/F",
+    "company": "Inetum",
+    "location": "La Chapelle-sur-Erdre",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-29",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-%E2%80%93-solutions-ia-automatisation-h-f-at-inetum-4492087932",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-29T12:00:36.204013+00:00"
+  },
+  {
+    "id": "li-4505860873",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack Java / Quarkus / React Confirmé (H/F)",
+    "company": "GROUPE SYD",
+    "location": "Niort",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-29",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-quarkus-react-confirm%C3%A9-h-f-at-groupe-syd-4505860873",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-29T12:00:36.204014+00:00"
+  },
+  {
     "id": "li-4506687262",
     "source": "LinkedIn",
     "title": "Développeur Fullstack Python / React (H/F)",
@@ -782,19 +852,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/217XQPK",
     "experience_detected": "required",
     "first_seen": "2026-12-22T18:46:54.430207+00:00"
-  },
-  {
-    "id": "ft-217XFJW",
-    "source": "France Travail",
-    "title": "Développeur ERP / fullstack (H/F)",
-    "company": "FONDATION TERRE DE LIENS",
-    "location": "26 - CREST",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "Annuel de 37000.0 Euros à 42000.0 Euros - Rémunération selon CCN ECLAT et expérience",
-    "published_at": "2026-12-22T10:33:49.124Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217XFJW",
-    "experience_detected": "required",
-    "first_seen": "2026-12-22T11:00:01.950241+00:00"
   }
 ]
