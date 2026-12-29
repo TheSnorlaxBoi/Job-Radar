@@ -1,5 +1,47 @@
 [
   {
+    "id": "li-4468773323",
+    "source": "LinkedIn",
+    "title": "Developpeur Fullstack Confirmé H/F",
+    "company": "Extia",
+    "location": "Lille",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-29",
+    "url": "https://fr.linkedin.com/jobs/view/developpeur-fullstack-confirm%C3%A9-h-f-at-extia-4468773323",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-29T19:51:39.962495+00:00"
+  },
+  {
+    "id": "li-4437095710",
+    "source": "LinkedIn",
+    "title": "Développeur Java Fullstack Confirmé H/F",
+    "company": "Extia",
+    "location": "Grenoble",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-29",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-java-fullstack-confirm%C3%A9-h-f-at-extia-4437095710",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-29T19:51:39.962496+00:00"
+  },
+  {
+    "id": "li-4495223031",
+    "source": "LinkedIn",
+    "title": "Développeur Fullstack C# / React (H/F)",
+    "company": "SEGULA Technologies",
+    "location": "Colmar",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-29",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-c%23-react-h-f-at-segula-technologies-4495223031",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-29T19:51:39.962497+00:00"
+  },
+  {
     "id": "ft-0116140",
     "source": "France Travail",
     "title": "Développeur Fullstack Java/Angular (H/F)",
@@ -838,19 +880,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/9999158",
     "experience_detected": "none_required",
     "first_seen": "2026-12-23T00:10:14.687474+00:00"
-  },
-  {
-    "id": "ft-217XQPK",
-    "source": "France Travail",
-    "title": "Développeur fullstack (H/F)",
-    "company": "BAP ALTUN",
-    "location": "69 - RILLIEUX LA PAPE",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "Annuel de 28000.0 Euros à 32000.0 Euros",
-    "published_at": "2026-12-22T15:09:06.791Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217XQPK",
-    "experience_detected": "required",
-    "first_seen": "2026-12-22T18:46:54.430207+00:00"
   }
 ]
