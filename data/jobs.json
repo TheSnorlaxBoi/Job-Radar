@@ -1,5 +1,19 @@
 [
   {
+    "id": "ft-0167698",
+    "source": "France Travail",
+    "title": "Lead Développeur Fullstack H/F",
+    "company": "Non précisé",
+    "location": "44 - Nantes",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-30T12:51:41.596Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0167698",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-30T19:03:05.061297+00:00"
+  },
+  {
     "id": "ft-0158837",
     "source": "France Travail",
     "title": "Développeur Fullstack Python / FastAPI - IA (F/H) - CDI",
@@ -796,19 +810,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/0032492",
     "experience_detected": "none_required",
     "first_seen": "2026-12-23T23:57:15.189254+00:00"
-  },
-  {
-    "id": "ft-0026045",
-    "source": "France Travail",
-    "title": "Développeur Fullstack Java/Angular - IA Générative H/F",
-    "company": "Non précisé",
-    "location": "92 - Hauts-de-Seine",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-23T12:26:55.901Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0026045",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-23T18:40:33.126742+00:00"
   }
 ]
