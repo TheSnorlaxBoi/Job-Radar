@@ -756,20 +756,6 @@
     "first_seen": "2026-12-23T23:57:15.189254+00:00"
   },
   {
-    "id": "li-4504681745",
-    "source": "LinkedIn",
-    "title": "Développeur C# / .NET / WPF Junior (H/F)",
-    "company": "ACENSI",
-    "location": "Strasbourg",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-23",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-c%23-net-wpf-junior-h-f-at-acensi-4504681745",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-23T23:57:15.189352+00:00"
-  },
-  {
     "id": "ft-0026045",
     "source": "France Travail",
     "title": "Développeur Fullstack Java/Angular - IA Générative H/F",
@@ -784,34 +770,6 @@
     "first_seen": "2026-12-23T18:40:33.126742+00:00"
   },
   {
-    "id": "li-4505986604",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack - Java - F/H",
-    "company": "Ciril GROUP",
-    "location": "Villeurbanne",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-23",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-f-h-at-ciril-group-4505986604",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-23T18:40:33.126820+00:00"
-  },
-  {
-    "id": "li-4504694203",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack Java / React",
-    "company": "skiils",
-    "location": "Suresnes",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-23",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-java-react-at-skiils-4504694203",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-23T18:40:33.126821+00:00"
-  },
-  {
     "id": "ft-0006055",
     "source": "France Travail",
     "title": "Ingénieur développeur fullstack Java/Angular - Services Financiers - Angers (H/F)",
@@ -824,61 +782,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/0006055",
     "experience_detected": "none_required",
     "first_seen": "2026-12-23T11:10:34.865427+00:00"
-  },
-  {
-    "id": "li-4505926096",
-    "source": "LinkedIn",
-    "title": "Développeur C++ Junior H/F (CNA-0388)",
-    "company": "CN Amirault - Recrutements Tech",
-    "location": "Montpellier",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-23",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-c%2B%2B-junior-h-f-cna-0388-at-cn-amirault-recrutements-tech-4505926096",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-23T11:10:34.865504+00:00"
-  },
-  {
-    "id": "li-4503586558",
-    "source": "LinkedIn",
-    "title": "Analyste Développeur COBOL Junior – Applications et Solutions Bancaires (H/F)",
-    "company": "CITECH",
-    "location": "Strasbourg",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-23",
-    "url": "https://fr.linkedin.com/jobs/view/analyste-d%C3%A9veloppeur-cobol-junior-%E2%80%93-applications-et-solutions-bancaires-h-f-at-citech-4503586558",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-23T11:10:34.865505+00:00"
-  },
-  {
-    "id": "li-4505616921",
-    "source": "LinkedIn",
-    "title": "Développeur Fullstack Confirmé Java/Angular H/F",
-    "company": "EngRadar",
-    "location": "Mougins",
-    "contract": "",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-23",
-    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-fullstack-confirm%C3%A9-java-angular-h-f-at-engradar-4505616921",
-    "experience_detected": "unknown",
-    "first_seen": "2026-12-23T11:10:34.865508+00:00"
-  },
-  {
-    "id": "ft-9999158",
-    "source": "France Travail",
-    "title": "Convoyeur automobile H/F",
-    "company": "Non précisé",
-    "location": "44 - Nantes",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-22T21:32:21.794Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9999158",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-23T00:10:14.687474+00:00"
   }
 ]
