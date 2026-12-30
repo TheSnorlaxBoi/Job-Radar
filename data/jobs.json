@@ -1,5 +1,47 @@
 [
   {
+    "id": "ft-0158837",
+    "source": "France Travail",
+    "title": "Développeur Fullstack Python / FastAPI - IA (F/H) - CDI",
+    "company": "Collective.work",
+    "location": "75 - Paris",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "Annuel de 45000.0 Euros à 45000.0 Euros",
+    "published_at": "2026-12-30T09:02:47.608Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0158837",
+    "experience_detected": "required",
+    "first_seen": "2026-12-30T11:34:03.064128+00:00"
+  },
+  {
+    "id": "li-4505330994",
+    "source": "LinkedIn",
+    "title": "Développeur Junior Power Plateforme / MSBI",
+    "company": "Free-Work",
+    "location": "Paris",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-30",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-junior-power-plateforme-msbi-at-free-work-4505330994",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-30T11:34:03.064189+00:00"
+  },
+  {
+    "id": "li-4505351050",
+    "source": "LinkedIn",
+    "title": "Développeur junior Power Platform et MSBI",
+    "company": "Free-Work",
+    "location": "Paris",
+    "contract": "",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-30",
+    "url": "https://fr.linkedin.com/jobs/view/d%C3%A9veloppeur-junior-power-platform-et-msbi-at-free-work-4505351050",
+    "experience_detected": "unknown",
+    "first_seen": "2026-12-30T11:34:03.064190+00:00"
+  },
+  {
     "id": "li-4468773323",
     "source": "LinkedIn",
     "title": "Developpeur Fullstack Confirmé H/F",
@@ -768,19 +810,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/0026045",
     "experience_detected": "none_required",
     "first_seen": "2026-12-23T18:40:33.126742+00:00"
-  },
-  {
-    "id": "ft-0006055",
-    "source": "France Travail",
-    "title": "Ingénieur développeur fullstack Java/Angular - Services Financiers - Angers (H/F)",
-    "company": "Forums Talents Handicap",
-    "location": "49 - Angers",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-23T04:00:30.618Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0006055",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-23T11:10:34.865427+00:00"
   }
 ]
