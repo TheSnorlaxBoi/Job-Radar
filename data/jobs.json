@@ -1,5 +1,75 @@
 [
   {
+    "id": "ft-0194905",
+    "source": "France Travail",
+    "title": "Développeur Fullstack Java Senior - Rennes / Brest F/H",
+    "company": "Non précisé",
+    "location": "35 - Rennes",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-31T12:45:44.324Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0194905",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-31T11:56:26.749733+00:00"
+  },
+  {
+    "id": "ft-0191787",
+    "source": "France Travail",
+    "title": "Développeur Fullstack Java / Angular (IHM) (H/F)",
+    "company": "AXIOME Groupe",
+    "location": "83 - Ollioules",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-31T11:21:35.519Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0191787",
+    "experience_detected": "required",
+    "first_seen": "2026-12-31T11:56:26.749734+00:00"
+  },
+  {
+    "id": "ft-0191704",
+    "source": "France Travail",
+    "title": "Développeur.euse Fullstack expérimenté Java / React (H/F)",
+    "company": "Synanto",
+    "location": "34 - Montpellier",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-31T11:21:32.682Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0191704",
+    "experience_detected": "required",
+    "first_seen": "2026-12-31T11:56:26.749734+00:00"
+  },
+  {
+    "id": "ft-0191615",
+    "source": "France Travail",
+    "title": "Développeur Fullstack React / TypeScript - Immobilier digital (H/F)",
+    "company": "ALENTA",
+    "location": "92 - Levallois-Perret",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-31T11:21:30.234Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0191615",
+    "experience_detected": "required",
+    "first_seen": "2026-12-31T11:56:26.749735+00:00"
+  },
+  {
+    "id": "ft-0182239",
+    "source": "France Travail",
+    "title": "Ingénieur développeur fullstack Java/Angular - Services Financiers - Angers (H/F)",
+    "company": "Forums Talents Handicap",
+    "location": "49 - Angers",
+    "contract": "CDI",
+    "remote": false,
+    "salary": "",
+    "published_at": "2026-12-31T04:00:41.628Z",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0182239",
+    "experience_detected": "none_required",
+    "first_seen": "2026-12-31T11:56:26.749736+00:00"
+  },
+  {
     "id": "ft-0167698",
     "source": "France Travail",
     "title": "Lead Développeur Fullstack H/F",
@@ -600,19 +670,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/0049307",
     "experience_detected": "none_required",
     "first_seen": "2026-12-24T15:26:19.836985+00:00"
-  },
-  {
-    "id": "ft-0038344",
-    "source": "France Travail",
-    "title": "Analyste Développeur Fullstack Java/Angular (H/F)",
-    "company": "Groupe Talents Handicap",
-    "location": "63 - Puy-de-Dôme",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-24T03:28:02.400Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0038344",
-    "experience_detected": "required",
-    "first_seen": "2026-12-24T05:22:00.677541+00:00"
   }
 ]
