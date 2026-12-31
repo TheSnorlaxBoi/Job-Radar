@@ -642,33 +642,5 @@
     "url": "https://candidat.francetravail.fr/offres/recherche/detail/0060173",
     "experience_detected": "required",
     "first_seen": "2026-12-25T04:43:09.752601+00:00"
-  },
-  {
-    "id": "ft-0050493",
-    "source": "France Travail",
-    "title": "Sénior développeur fullstack JS - AI Augmented F/H",
-    "company": "Non précisé",
-    "location": "44 - Nantes",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-24T12:12:33.186Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0050493",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-24T15:26:19.836984+00:00"
-  },
-  {
-    "id": "ft-0049307",
-    "source": "France Travail",
-    "title": "Développeur/euse Fullstack - .NET - Développement Régional - Clermont-Ferrand H/F",
-    "company": "Non précisé",
-    "location": "63 - Clermont-Ferrand",
-    "contract": "CDI",
-    "remote": false,
-    "salary": "",
-    "published_at": "2026-12-24T12:11:00.576Z",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/0049307",
-    "experience_detected": "none_required",
-    "first_seen": "2026-12-24T15:26:19.836985+00:00"
   }
 ]
